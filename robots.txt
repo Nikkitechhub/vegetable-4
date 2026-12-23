@@ -1,0 +1,14 @@
+
+User-agent: *
+Allow: /
+
+# Prevent search engines from indexing private or non-public pages
+Disallow: /admin/
+Disallow: /api/
+Disallow: /account.html
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /checkout.html
+
+# Sitemap location
+Sitemap: https://www.yourdomain.com/sitemap.xml
