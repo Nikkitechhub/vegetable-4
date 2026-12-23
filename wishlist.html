@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View your saved FreshBasket Global products.">
+  <title>My Wishlist | FreshBasket Global</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <div class="announcement">Your favourite products, all in one place.</div>
+
+  <header class="header">
+    <div class="header-main container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">F</span>
+        <span>FreshBasket<span class="logo-global"> Global</span></span>
+      </a>
+      <form class="search-box" id="search-form">
+        <input id="search-input" type="search" placeholder="Search products...">
+        <button type="submit">⌕</button>
+      </form>
+      <div class="header-actions">
+        <a class="header-link" href="account.html">♙ Account</a>
+        <a class="header-link" href="wishlist.html">♡ Wishlist</a>
+        <a class="header-link cart-link" href="cart.html">🛒 Cart <span class="cart-count" id="cart-count">0</span></a>
+      </div>
+    </div>
+    <nav class="navigation">
+      <div class="container nav-inner">
+        <a class="category-nav" href="categories.html">☰ Categories</a>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-main">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Wishlist</div>
+
+    <section class="page-heading">
+      <span class="eyebrow">YOUR SAVED COLLECTION</span>
+      <h1>My Wishlist</h1>
+      <p>Keep your favourite products close at hand.</p>
+    </section>
+
+    <div id="wishlist-products" class="product-grid"></div>
+
+    <div id="wishlist-empty" class="empty-state" hidden>
+      <div class="empty-heart">♡</div>
+      <h2>Your wishlist is waiting</h2>
+      <p>Save products you love and find them here later.</p>
+      <a href="shop.html" class="btn btn-primary">Explore Products</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> FreshBasket Global.</p>
+      <a href="index.html">Back to Home ↑</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/products.js"></script>
+  <script src="js/wishlist.js"></script>
+</body>
+</html>
